@@ -1,0 +1,94 @@
+/* reset */
+*{
+    background-color: blue;
+    padding: 5px;
+    color: chartreuse;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+    
+
+}
+/*body*/
+body {
+    background-color: blueviolet;
+    padding: 5px;
+    line-height: 20px;
+
+}
+/* header */
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px  20px;
+    color: darkgoldenrod;
+    align-items: center;
+    background-color: black;
+    
+
+}
+/* logo */
+logo{
+    font-size: 30px;
+    font-weight: 100;
+    font-size: medium;
+    margin-left: 20PX;
+}
+logo hover{
+    margin-left: 20px;
+    transition: none;
+    padding: 20px;
+    align-items: left;
+    justify-content:space-between ;
+}
+/* navigation */
+nav a {
+    transition: 0.3s;
+    margin-top: 20px;
+    text-decoration: none;
+    color: white;
+}
+nav {
+    margin-top: 30px;
+    font-size: 20px;
+    text-decoration: underli
+}
+/* hero section */
+.hero {
+    font-size:10px;
+    color: blueviolet;
+    padding: 5px;
+    align-items: center;
+    background-color: blue;
+    max-width: min-content;
+    
+}
+/*   grid */
+.service{
+
+
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  background-color: dodgerblue;
+  padding: 5px;
+  color: chartreuse;
+  max-width: 1080cap;
+    
+    
+}
+/* work */
+.service{
+    background-color: blueviolet;
+    color: chartreuse;
+    padding: 10px;
+    align-items: right;
+    text-decoration: none;
+}
+    
+
+
+    
+
+    
