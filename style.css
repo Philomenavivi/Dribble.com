@@ -1,9 +1,8 @@
 /* reset */
 *{
-    background-color: blue;
     padding: 5px;
-    color: chartreuse;
-    text-align: center;
+    color:black;
+    text-align: justify;
     font-family: Georgia, 'Times New Roman', Times, serif;
     box-sizing: border-box;
     
@@ -11,56 +10,62 @@
 }
 /*body*/
 body {
-    background-color: blueviolet;
+    background-color: rgb(252, 249, 255);
     padding: 5px;
     line-height: 20px;
+    max-width: 1080px;
+    margin:  auto;
+    align-content: flex-start;
 
 }
 /* header */
 header{
     display: flex;
-    justify-content: space-between;
+    justify-content: flex-start;
     padding: 30px  20px;
     color: darkgoldenrod;
     align-items: center;
-    background-color: black;
+    background-color:gray;
     
 
 }
 /* logo */
 logo{
-    font-size: 30px;
-    font-weight: 100;
+    font-size: 20px;
+    font-weight: 50;
     font-size: medium;
     margin-left: 20PX;
 }
 logo hover{
     margin-left: 20px;
     transition: none;
-    padding: 20px;
+    border-radius: 20px;
+    
     align-items: left;
     justify-content:space-between ;
 }
 /* navigation */
 nav a {
     transition: 0.3s;
-    margin-top: 20px;
+    margin-inline-start: 20px;
     text-decoration: none;
     color: white;
+    align-content: flex-start;
 }
 nav {
     margin-top: 30px;
     font-size: 20px;
-    text-decoration: underli
+    align-items: flex-start;
+    border-radius: 2px;
 }
 /* hero section */
 .hero {
     font-size:10px;
-    color: blueviolet;
-    padding: 5px;
+    color: gray;
+    padding: 2px;
     align-items: center;
-    background-color: blue;
-    max-width: min-content;
+    background-color: white;
+    max-width: none;
     
 }
 /*   grid */
@@ -70,23 +75,30 @@ nav {
 
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 10px;
-  background-color: dodgerblue;
-  padding: 5px;
-  color: chartreuse;
-  max-width: 1080cap;
+  gap: 1px;
+  background-color: white;
+  
+  
     
     
 }
 /* work */
 .service{
-    background-color: blueviolet;
+    background-color:gray;
     color: chartreuse;
-    padding: 10px;
     align-items: right;
     text-decoration: none;
 }
-    
+
+.btn{
+    border-radius: 10px;
+    border: 1px solid rgb(167, 167, 167);
+    padding: 5px;
+}
+
+.dark-button{
+    background-color:black;
+}
 
 
     
